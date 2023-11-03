@@ -6,8 +6,7 @@ Dit zijn alle aantekeningen die ik heb genoteerd voor de we-love-web.
 Voor deze we-love-web heb ik de volgende aantekeningen gemaakt.
 Deze presentatie is gegeven door: Tim borst
 
-**Per uur betalen**
-
+### Per uur betalen
 volgens de presentatie is het beter om per uur betaald te krijgen omdat je dan
 betaald krijgt voor het aantal uren dat je bezig bent met het project.
 
