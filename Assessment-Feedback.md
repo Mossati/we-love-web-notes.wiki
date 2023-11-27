@@ -2,12 +2,14 @@
 Ik heb in sprint 4 Look and Feel gewerkt aan de feedback verwerken die ik tijdens het assessment heb gekregen.
 
 **Feedback:**
+
 Dit waren de goede punten die ik had gekregen tijdens het assessment.
 * wat goed dat je die breakdown schetsen inzet
 * goed dat je er altijd bent en gemotiveerd bent
 * wat goed dat je de eindgebruiker het belangrijkste vind
 
 **Tips:**
+
 Dit zijn de punten waar ik deze sprint aan heb gewerkt om mijn beperkingen te verbeteren.
 * Wat is je bewijslast?
 * Waarom is het goede bewijslast?
@@ -17,6 +19,7 @@ Dit zijn de punten waar ik deze sprint aan heb gewerkt om mijn beperkingen te ve
 * kijk ook bij andere mensen, niet alleen mensen uit je squad
 
 **Verwerkingen**
+
 Ik had moeite met het schrijven van de juiste informatie voor het bewijslast in portflow, de
 informatie was vaak te algemeen en kaal.
 Dit begrijp ik nu beter en ik schrijf de bewijslast stap voor stap in detail met de verwerkte feedback.
